@@ -1,5 +1,7 @@
 # 7yuan-app · 7 块钱做一个自己的 app
 
+> 同作者的其他开源小工具：[quote-card-factory](https://github.com/Hanqer73/quote-card-factory)（文字渲染成小红书配图）· [token-calendar](https://github.com/Hanqer73/token-calendar)（AI coding token 消耗热力图）
+
 > 不会写代码，用 AI coding 工具 + GitHub Pages + 7 元域名，
 > 给自己做一个手机桌面上能打开的 app。
 >
